@@ -41,4 +41,5 @@ def age_check():
 # ВЫЗОВ ФУНКЦИИ
 age_check()
 
-
+# Первый день в QA. Код на GitHub
+git remote add origin https://github.com/markovnich-kram/python-qa-bootcamp.git
